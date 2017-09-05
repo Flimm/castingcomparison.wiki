@@ -20,11 +20,13 @@ Welcome to the phpstrictcasting wiki!
 | `"010"` | `10` | `10` | `10` | `10` or `8` |
 
 
-TODO 
 
+|   | PHP 7 | Python 3 | Javascript |
+| - | ------| -------- | ---------- |
+| Casting to boolean | `(bool) $foobar` | `bool(foobar)` | `Boolean(foobar)` |
 | `""` | `false` | `False` | `false` |
 | `"0"` | `false` | `True` | `true` |
-| `"abc"` | `true` | `True` | `true' |
+| `"abc"` | `true` | `True` | `true` |
 | `null`/`None`/`null` | `false` | `False` | `false` |
 | `undefined` | | | `false` |
 | `0` | `false` | `False` | `false` |
