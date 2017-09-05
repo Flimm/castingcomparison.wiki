@@ -24,6 +24,7 @@ Welcome to the phpstrictcasting wiki!
 |   | PHP 7 | Python 3 | Javascript |
 | - | ------| -------- | ---------- |
 | Casting to boolean | `(bool) $foobar` | `bool(foobar)` | `Boolean(foobar)` |
+| Resulting type | `bool` | `bool` | `boolean` |
 | `""` | `false` | `False` | `false` |
 | `"0"` | `false` | `True` | `true` |
 | `"abc"` | `true` | `True` | `true` |
