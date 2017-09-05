@@ -16,3 +16,12 @@ Welcome to the phpstrictcasting wiki!
 | `4.5` | `4` | `4` | `4` | `4` |
 | `null`/`None`/`null` | `0` | `0` | `TypeError` | `NaN` |
 | `undefined` | | | | `NaN` |
+| `"0x10"` | `0` | `0` | `ValueError` | `16` |
+| `"010"` | `10` | `10` | `10` | `10` or `8` |
+| `""` | `false` | `False` | `false` |
+| `"0"` | `false` | `True` | `true` |
+| `"abc"` | `true` | `True` | `true' |
+| `null`/`None`/`null` | `false` | `False` | `false` |
+| `undefined` | | | `false` |
+| `0` | `false` | `False` | `false` |
+| `1` | `true` | `True` | `true` |
