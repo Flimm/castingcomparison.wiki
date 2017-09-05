@@ -18,6 +18,10 @@ Welcome to the phpstrictcasting wiki!
 | `undefined` | | | | `NaN` |
 | `"0x10"` | `0` | `0` | `ValueError` | `16` |
 | `"010"` | `10` | `10` | `10` | `10` or `8` |
+
+
+TODO 
+
 | `""` | `false` | `False` | `false` |
 | `"0"` | `false` | `True` | `true` |
 | `"abc"` | `true` | `True` | `true' |
